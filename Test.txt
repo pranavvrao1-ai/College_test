@@ -1,0 +1,5 @@
+This is GIT bash
+There are many commands
+Use this to delete a commit
+Use this to stage a commit
+New change
