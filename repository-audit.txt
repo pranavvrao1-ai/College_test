@@ -1,0 +1,3 @@
+Repository history audit
+Purpose: Verify commit authorship and chronology.
+Scope: College_test repository.
