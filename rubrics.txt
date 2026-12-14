@@ -1,4 +1,4 @@
 Criterion,Description
-Code Quality,Follows standard conventions
+Code Quality,Follows coding standards and naming conventions
 Commit Quality,Use specific and descriptive commit messages
 Delivery,Submitted on time via GitHub
