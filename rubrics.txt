@@ -1,0 +1,4 @@
+Criterion,Description
+Code Quality,Follows standard conventions
+Commit Quality,Commits should contain detailed messages
+Delivery,Submitted on time via GitHub
