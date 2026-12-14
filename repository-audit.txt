@@ -1,4 +1,4 @@
 Repository history audit
 Purpose: Verify commit authorship, chronology, and change rationale.
-Scope: College_test repository.
+Scope: College_test repository (main and history-audit branches).
 Evidence: git log, git show, and git blame.
